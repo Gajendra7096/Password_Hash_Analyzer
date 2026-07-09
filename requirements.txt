@@ -1,0 +1,15 @@
+# Password Hash Analyzer & Cracker
+# Educational Cybersecurity Project
+#
+# All dependencies are part of Python's standard library.
+# No external packages are required.
+
+# For reference, these are the modules used:
+# - tkinter (GUI framework)
+# - hashlib (hashing algorithms)
+# - threading (concurrent operations)
+# - os (file system operations)
+# - datetime (timestamps)
+# - re (regular expressions for strength checker)
+# - time (performance timing)
+# - typing (type hints)
